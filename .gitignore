@@ -1,0 +1,3 @@
+*.bin
+*.vbt
+__pycache__/

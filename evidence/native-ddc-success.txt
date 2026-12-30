@@ -1,0 +1,6 @@
+i915 0000:00:02.0: [drm:firmware_get_vbt [i915]] Found valid VBT firmware "axioo-tc3-native-ddc.vbt"
+i915 0000:00:02.0: [drm:intel_hdmi_ddc_pin [i915]] [ENCODER:546:DDI TC3/PHY TC3] Using DDC pin 0xa (VBT)
+i915 0000:00:02.0: [drm:intel_hotplug_detect_connector [i915]] [CONNECTOR:547:HDMI-A-3] status updated from unknown to connected (epoch counter 0->1)
+i915 0000:00:02.0: [drm:intel_hotplug_detect_connector [i915]] [CONNECTOR:547:HDMI-A-3] status updated from connected to disconnected (epoch counter 1->2)
+i915 0000:00:02.0: [drm:_drm_edid_connector_property_update] [CONNECTOR:547:HDMI-A-3] EDID changed, epoch counter 3
+i915 0000:00:02.0: [drm:intel_hotplug_detect_connector [i915]] [CONNECTOR:547:HDMI-A-3] status updated from disconnected to connected (epoch counter 3->4)

@@ -1,0 +1,2 @@
+i915 0000:00:02.0: [drm:intel_hdmi_init_connector [i915]] Adding HDMI connector on [ENCODER:549:DDI TC3/PHY TC3]
+i915 0000:00:02.0: [drm:intel_hdmi_ddc_pin [i915]] [ENCODER:549:DDI TC3/PHY TC3] DDC pin 10 already claimed by [ENCODER:537:DDI TC2/PHY TC2]

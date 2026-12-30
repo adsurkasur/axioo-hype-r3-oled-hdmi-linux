@@ -1,0 +1,33 @@
+[ 1727.149597] kernel: i915 0000:00:02.0: [drm:intel_hpd_irq_handler [i915]] Received HPD interrupt on PIN 10 - cnt: 10
+[ 1727.306490] kernel: i915 0000:00:02.0: [drm:i915_hotplug_work_func [i915]] running encoder hotplug functions
+[ 1727.306804] kernel: i915 0000:00:02.0: [drm:i915_hotplug_work_func [i915]] Connector DP-2 (pin 10) received hotplug event. (retry 0)
+[ 1727.311124] kernel: i915 0000:00:02.0: [drm:intel_hotplug_detect_connector [i915]] [CONNECTOR:538:DP-2] status updated from connected to disconnected (epoch counter 2->3)
+[ 1727.311619] kernel: i915 0000:00:02.0: [drm:i915_hotplug_work_func [i915]] Connector HDMI-A-3 (pin 10) received hotplug event. (retry 0)
+[ 1727.393192] kernel: i915 0000:00:02.0: [drm:drm_helper_probe_single_connector_modes] [CONNECTOR:516:HDMI-A-1] disconnected
+[ 1727.395923] kernel: i915 0000:00:02.0: [drm:drm_helper_probe_single_connector_modes] [CONNECTOR:534:HDMI-A-2] disconnected
+[ 1727.404023] kernel: i915 0000:00:02.0: [drm:drm_helper_probe_single_connector_modes] [CONNECTOR:546:HDMI-A-3] disconnected
+[ 1730.957333] kernel: i915 0000:00:02.0: [drm:drm_helper_probe_single_connector_modes] [CONNECTOR:516:HDMI-A-1] disconnected
+[ 1730.959221] kernel: i915 0000:00:02.0: [drm:drm_helper_probe_single_connector_modes] [CONNECTOR:534:HDMI-A-2] disconnected
+[ 1730.966127] kernel: i915 0000:00:02.0: [drm:drm_helper_probe_single_connector_modes] [CONNECTOR:546:HDMI-A-3] disconnected
+[ 1736.663038] kernel: i915 0000:00:02.0: [drm:intel_hpd_irq_handler [i915]] Received HPD interrupt on PIN 11 - cnt: 10
+[ 1736.663519] kernel: i915 0000:00:02.0: [drm:i915_hotplug_work_func [i915]] running encoder hotplug functions
+[ 1736.665426] kernel: i915 0000:00:02.0: [drm:intel_hpd_irq_handler [i915]] Received HPD interrupt on PIN 11 - cnt: 20
+[ 1736.665772] kernel: i915 0000:00:02.0: [drm:i915_hotplug_work_func [i915]] running encoder hotplug functions
+[ 1736.683698] kernel: i915 0000:00:02.0: [drm:intel_hpd_irq_handler [i915]] Received HPD interrupt on PIN 11 - cnt: 30
+[ 1736.684029] kernel: i915 0000:00:02.0: [drm:i915_hotplug_work_func [i915]] running encoder hotplug functions
+[ 1750.016597] kernel: i915 0000:00:02.0: [drm:intel_hpd_irq_handler [i915]] Received HPD interrupt on PIN 11 - cnt: 10
+[ 1750.017058] kernel: i915 0000:00:02.0: [drm:i915_hotplug_work_func [i915]] running encoder hotplug functions
+[ 1750.523409] kernel: i915 0000:00:02.0: [drm:intel_hpd_irq_handler [i915]] Received HPD interrupt on PIN 11 - cnt: 20
+[ 1750.523863] kernel: i915 0000:00:02.0: [drm:i915_hotplug_work_func [i915]] running encoder hotplug functions
+[ 1750.526989] kernel: i915 0000:00:02.0: [drm:intel_hpd_irq_handler [i915]] Received HPD interrupt on PIN 11 - cnt: 30
+[ 1750.527365] kernel: i915 0000:00:02.0: [drm:i915_hotplug_work_func [i915]] running encoder hotplug functions
+[ 1763.385771] kernel: i915 0000:00:02.0: [drm:intel_hpd_irq_handler [i915]] Received HPD interrupt on PIN 11 - cnt: 10
+[ 1763.386224] kernel: i915 0000:00:02.0: [drm:i915_hotplug_work_func [i915]] running encoder hotplug functions
+[ 1763.389771] kernel: i915 0000:00:02.0: [drm:intel_hpd_irq_handler [i915]] Received HPD interrupt on PIN 11 - cnt: 20
+[ 1763.390116] kernel: i915 0000:00:02.0: [drm:i915_hotplug_work_func [i915]] running encoder hotplug functions
+[ 1763.502402] kernel: i915 0000:00:02.0: [drm:intel_hpd_irq_handler [i915]] Received HPD interrupt on PIN 11 - cnt: 30
+[ 1763.503151] kernel: i915 0000:00:02.0: [drm:i915_hotplug_work_func [i915]] running encoder hotplug functions
+[ 1765.815196] kernel: i915 0000:00:02.0: [drm:intel_hpd_irq_handler [i915]] Received HPD interrupt on PIN 11 - cnt: 10
+[ 1765.815698] kernel: i915 0000:00:02.0: [drm:i915_hotplug_work_func [i915]] running encoder hotplug functions
+[ 1766.259915] kernel: i915 0000:00:02.0: [drm:intel_hpd_irq_handler [i915]] Received HPD interrupt on PIN 11 - cnt: 20
+[ 1766.260320] kernel: i915 0000:00:02.0: [drm:i915_hotplug_work_func [i915]] running encoder hotplug functions
