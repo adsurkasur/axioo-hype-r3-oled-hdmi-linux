@@ -1,0 +1,22 @@
+Persistent workaround verification on Ubuntu kernel 7.0.0-56-generic.
+Both monitors were connected individually to the laptop's built-in HDMI port.
+The active kernel command line included:
+  i915.vbt_firmware=axioo-hype-r3-oled-dn25crv305-i915-hdmi-native-ddc.vbt
+It contained neither drm.edid_firmware nor a forced video mode.
+
+BenQ test — selected fields from gdctl and DRM sysfs:
+  Monitor HDMI-3 (BenQ Corporation 22")
+  Vendor: BNQ
+  Product: BenQ VW2245Z
+  Current mode: 1920x1080@60.000
+  card1-HDMI-A-3 EDID=128 bytes
+
+MSI test — selected fields from gdctl and DRM sysfs:
+  Monitor HDMI-3 (Microstep 24")
+  Vendor: MSI
+  Product: MSI MP243X
+  Current mode: 1920x1080@99.999
+  card1-HDMI-A-3 EDID=256 bytes
+
+The owner reported a stable picture at 100 Hz on the MSI during this test.
+Display serial numbers and unrelated boot arguments are omitted.

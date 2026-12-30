@@ -15,7 +15,7 @@ The built-in HDMI port on one Axioo HYPE-R3 OLED worked in Windows but showed **
 | Ubuntu | 26.04.1 LTS, GNOME Shell 50.1 on Wayland, Intel `i915` |
 | Kernels | Stock HDMI failed on `7.0.0-48-generic` and `7.0.0-56-generic`. Fix tested on `7.0.0-56-generic`. |
 | Secure Boot | Enabled when tested |
-| External monitor | MSI PRO MP243X, identified by Linux as MSI MP243X. Verified mode 1920×1080 at 60 Hz. |
+| External monitors | MSI PRO MP243X, identified as MSI MP243X (1920×1080 at 60 and 100 Hz), and BenQ VW2245Z (1920×1080 at 60 Hz). |
 | Comparison | Same monitor and HDMI cable via built-in HDMI and via USB-C to HDMI. Adapter make and Windows version were not recorded. |
 
 ## Test results
@@ -29,8 +29,10 @@ The built-in HDMI port on one Axioo HYPE-R3 OLED worked in Windows but showed **
 | First override, move TC3 off the conflicting DDC pin | TC3 registered as HDMI-A-4 and received hotplug events. Reading the monitor over DDC failed with timeouts in both the normal and fallback paths. |
 | First override plus MSI EDID and forced 1080p60 | Built-in HDMI produced a picture. This tested the video path with one known display profile. |
 | Final override, native DDC and automatic detection | TC3 registered as HDMI-A-3 and read 256 bytes of EDID from the MSI monitor. GNOME selected 1920×1080 at 60 Hz. The log shows connection, disconnection and reconnection. No EDID override or forced mode was used. |
+| Persistent override, BenQ VW2245Z, direct HDMI | Detected automatically as HDMI-A-3. The driver read a 128-byte EDID. Active mode 1920×1080 at 60.000 Hz. |
+| Persistent override, MSI MP243X, direct HDMI | Detected automatically as HDMI-A-3. The driver read a 256-byte EDID. The selected 100 Hz mode was active at 1920×1080 at 99.999 Hz. The owner reported a stable picture during the test. |
 
-The final override has been verified with one monitor. USB-C-to-HDMI with the final override, projectors, other BIOS versions, hardware revisions, and future kernels are unverified. The final override preserves DisplayPort in the TC2 VBT entry, but removes its HDMI/DVI declaration. Test any adapter you depend on.
+The final override has been verified with two external monitors. USB-C-to-HDMI with the final override, projectors, other BIOS versions, hardware revisions, and future kernels are unverified. The final override preserves DisplayPort in the TC2 VBT entry, but removes its HDMI/DVI declaration. Test any adapter you depend on.
 
 ## Generate the workaround
 
@@ -118,5 +120,6 @@ After removing the boot parameter, the copied VBT file in `/usr/lib/firmware` is
 - [Stock hotplug comparison](evidence/hdmi-hotplug-log.txt)
 - [Stock boot conflict](evidence/hdmi-tc3-boot-log.txt)
 - [Successful native DDC boot and hotplug](evidence/native-ddc-success.txt). The log uses the short filename from the experiment.
+- [Persistent override verification with BenQ and MSI](evidence/persistent-override-monitors.txt)
 - [Linux 7.0 Intel VBT mapping](https://github.com/torvalds/linux/blob/v7.0/drivers/gpu/drm/i915/display/intel_bios.c)
 - [Linux 7.0 Intel HDMI initialization](https://github.com/torvalds/linux/blob/v7.0/drivers/gpu/drm/i915/display/intel_hdmi.c)
